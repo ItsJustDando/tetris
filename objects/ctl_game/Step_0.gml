@@ -48,7 +48,7 @@ if !instance_exists(pnt_cell) && checkDestroy == 0 && room != rm_gameOver {
 		})
 	}
 
-	var _parentShapeBox = instance_create_layer(CELL_WIDTH*4-16, CELL_HEIGHT+16, "Shape_layer", obj_controllerCell, {
+	var _parentShapeBox = instance_create_layer(CELL_WIDTH*4-16, -16, "Shape_layer", obj_controllerCell, {
 		my_shape_type : _random_shape,
 		my_shape_sprite : _random_shape_sprite
 		})
