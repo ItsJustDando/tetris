@@ -1,0 +1,10 @@
+#macro CELL_WIDTH 32
+#macro CELL_HEIGHT 32
+
+#macro GAME_WIDTH 320
+#macro GAME_HEIGHT 512
+
+#macro C_DARK_LIME #c8e576
+#macro C_LIME #F7FFB8
+#macro C_LIME2 #A6D244
+#macro C_BLACK2 #001b26
