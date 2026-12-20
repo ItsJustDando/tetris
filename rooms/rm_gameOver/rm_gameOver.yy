@@ -1,5 +1,5 @@
 {
-  "$GMRoom":"",
+  "$GMRoom":"v1",
   "%Name":"rm_gameOver",
   "creationCodeFile":"",
   "inheritCode":false,

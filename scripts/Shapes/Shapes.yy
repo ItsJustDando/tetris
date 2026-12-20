@@ -1,5 +1,5 @@
 {
-  "$GMScript":"",
+  "$GMScript":"v1",
   "%Name":"Shapes",
   "isCompatibility":false,
   "isDnD":false,
